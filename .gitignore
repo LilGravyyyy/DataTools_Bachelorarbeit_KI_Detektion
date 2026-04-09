@@ -1,0 +1,64 @@
+# =========================
+# Python Virtual Environment
+# =========================
+.venv/
+
+# =========================
+# Python Bytecode / Caches
+# =========================
+__pycache__/
+*.py[cod]
+
+# =========================
+# Packaging / Build Artifacts
+# =========================
+*.egg-info/
+build/
+dist/
+
+# =========================
+# Test / Type Checker Caches
+# =========================
+.pytest_cache/
+.mypy_cache/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# IDE and Editor Files
+# =========================
+.vscode/
+.idea/
+.claude
+CLAUDE.md
+
+# =========================
+# OS-specific Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Pipeline-Daten (zu gross fuer Git)
+# =========================
+data/stage0_raw/
+data/stage1_protocols_min/
+data/stage2_speeches_parsed/
+data/stage3_speeches_master/
+data/stage4_detector_scores/
+
+# =========================
+# Stage 5 Analyse-Outputs (nur .py behalten)
+# =========================
+data/stage5_analysis/**
+!data/stage5_analysis/
+!data/stage5_analysis/**/
+!data/stage5_analysis/**/*.py
+
+# =========================
+# Sensitive Data
+# =========================
+data/sensitives/keys.json

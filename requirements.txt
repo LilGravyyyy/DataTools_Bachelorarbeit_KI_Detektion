@@ -1,0 +1,21 @@
+# ---- GPU / Deep Learning ----
+torch==2.10.0
+transformers==5.2.0
+
+# ---- Numerik & Datenverarbeitung ----
+numpy==2.4.2
+pandas==3.0.1
+scipy==1.17.0
+
+# ---- Statistik ----
+statsmodels==0.14.6
+
+# ---- Visualisierung ----
+matplotlib==3.10.8
+seaborn==0.13.2
+
+# ---- HTTP / API ----
+requests==2.32.5
+
+# ---- CLI / Utilities ----
+tqdm==4.67.3
